@@ -20,6 +20,16 @@ This project simulates a small company IT environment, demonstrating domain mana
 
 ![IT Help Desk Lab Architecture](Assets/Lab-Architecture.png)
 
+## Network Diagram
+
+![IT Help Desk Network Diagram](Architecture/Network-Diagram.png)
+
+This network diagram illustrates the IT Help Desk Operations Lab infrastructure built using VMware Workstation Pro. It shows the Host-Only VMnet1 network connecting DC01 (Windows Server 2022) and CLIENT01 (Windows 11 Pro).
+
+DC01 provides Active Directory Domain Services (AD DS), DNS, and the CompanyData shared folder. CLIENT01 connects to the `helpdesk.test` domain and accesses shared resources based on assigned permissions.
+
+Both virtual machines use the `192.168.66.0/24` subnet, with DC01 configured as the DNS server.
+
 ## Lab Environment
 
 | Component | Configuration |
