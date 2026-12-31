@@ -189,6 +189,38 @@ The following screenshots provide evidence of the lab configuration and verifica
 5.![Domain Joined Client](Screenshots/05-Domain-Joined.png)
 6.![Final Verification](Screenshots/06-Final-Verification.png)
 
+## Repository Structure
+
+```text
+IT-Helpdesk-Operations-Lab/
+│
+├── README.md
+│
+├── Assets/
+│   ├── IT-Help-Desk-Operations-Lab-Banner.png
+│   └── Lab-Architecture.png
+│
+├── Architecture/
+│   ├── Network-Diagram.png
+│   └── Network-Diagram.md
+│
+├── Documentation/
+│   ├── Project-Overview.md
+│   ├── Technical-Requirements.md
+│   └── Final-Report.md
+│
+├── Scripts/
+│   └── User-Management.ps1
+│
+└── Screenshots/
+    ├── 01-Server-Configuration.png
+    ├── 02-Active-Directory.png
+    ├── 03-User-Management.png
+    ├── 04-File-Permissions.png
+    ├── 05-Domain-Joined.png
+    └── 06-Final-Verification.png
+```
+
 ## Skills Demonstrated
 
 - Windows Server Administration
