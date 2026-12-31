@@ -2,11 +2,12 @@
 
 ![IT Help Desk Operations Lab](Assets/IT-Help-Desk-Operations-Lab-Banner.png)
 
-
-
-
-
-
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Windows Server](https://img.shields.io/badge/Windows_Server-2022-0078D4?logo=windows)
+![Active Directory](https://img.shields.io/badge/Active_Directory-Configured-2F6DB5)
+![DNS](https://img.shields.io/badge/DNS-Configured-blue)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell)
+![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
 
 A hands-on **IT Help Desk and System Administration Lab** built using **Windows Server 2022**, **Windows 11 Pro**, **VMware Workstation Pro**, **Active Directory Domain Services (AD DS)**, **DNS**, and **PowerShell**.
 
