@@ -59,7 +59,7 @@ The lab was implemented through the following stages:
 
 ## Network Diagram
 
-
+![IT Help Desk Network Diagram](Architecture/Network-Diagram.png)
 
 The network diagram presents the infrastructure of the IT Help Desk Operations Lab, deployed in VMware Workstation Pro using an isolated Host-Only network (VMnet1).
 
