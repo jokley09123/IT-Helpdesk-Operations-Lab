@@ -1,12 +1,11 @@
 # IT Help Desk Operations Lab
 
+![IT Help Desk Operations Lab](Assets/IT-Help-Desk-Operations-Lab-Banner.png)
 
 
 
 
 
-
-\
 
 
 A hands-on **IT Help Desk and System Administration Lab** built using **Windows Server 2022**, **Windows 11 Pro**, **VMware Workstation Pro**, **Active Directory Domain Services (AD DS)**, **DNS**, and **PowerShell**.
