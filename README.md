@@ -8,10 +8,9 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell)
 ![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
 
+A hands-on **IT Help Desk and System Administration Lab** built using **Windows Server 2022**, **Windows 11 Pro**, **VMware Workstation Pro**, **Active Directory Domain Services (AD DS)**, **DNS**, and **PowerShell**.
 
-A practical IT infrastructure lab built with **Windows Server 2022**, **Windows 11 Pro**, **Active Directory**, **DNS**, and **PowerShell**.
-
-This project simulates a small company IT environment, demonstrating domain management, employee accounts, shared folders, access permissions, and help desk troubleshooting.
+This project demonstrates a simulated corporate IT environment, covering domain controller configuration, Active Directory user and group management, departmental file sharing, NTFS permissions, access verification, and practical help desk troubleshooting. It also includes PowerShell automation to support user management and administrative reporting.
 
 ## Project Objectives
 
