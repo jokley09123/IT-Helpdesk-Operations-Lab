@@ -1,6 +1,15 @@
 # IT Help Desk Operations Lab
 ![IT Help Desk Operations Lab](Assets/IT-Help-Desk-Operations-Lab-Banner.png)
 
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Windows Server](https://img.shields.io/badge/Windows_Server-2022-0078D4?logo=windows)
+![Active Directory](https://img.shields.io/badge/Active_Directory-Configured-2F6DB5)
+![DNS](https://img.shields.io/badge/DNS-Configured-blue)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell)
+![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
+
+![IT Help Desk Operations Lab](Assets/IT-Help-Desk-Operations-Lab-Banner.png)
+
 A practical IT infrastructure lab built with **Windows Server 2022**, **Windows 11 Pro**, **Active Directory**, **DNS**, and **PowerShell**.
 
 This project simulates a small company IT environment, demonstrating domain management, employee accounts, shared folders, access permissions, and help desk troubleshooting.
