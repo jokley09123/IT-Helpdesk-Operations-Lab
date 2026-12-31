@@ -247,3 +247,14 @@ Potential improvements for future versions of this lab include:
 ## Project Status
 
 **Completed — Lab configuration and access verification successfully performed.**
+
+## Project Information
+
+**Project:** IT Help Desk Operations Lab  
+**Focus:** IT Help Desk & System Administration  
+**Platform:** VMware Workstation Pro  
+**Server:** Windows Server 2022  
+**Client:** Windows 11 Pro  
+**Author:** Abdirahman Abdulahi Kasim
+
+**Learn • Practice • Configure • Troubleshoot • Improve**
