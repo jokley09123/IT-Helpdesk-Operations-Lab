@@ -26,7 +26,7 @@ This project demonstrates a simulated corporate IT environment, covering domain 
 
 ## Lab Architecture
 
-
+![IT Help Desk Lab Architecture](Assets/Lab-Architecture.png)
 
 ## Lab Environment
 
