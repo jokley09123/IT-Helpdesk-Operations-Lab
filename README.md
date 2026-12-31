@@ -18,22 +18,7 @@ This project simulates a small company IT environment, demonstrating domain mana
 
 ## Lab Architecture
 
-```mermaid
-flowchart TD
-    A[VMware Workstation Pro]
-    A --> B[Host-Only Network: VMnet1]
-    B --> C[DC01 - Windows Server 2022]
-    B --> D[CLIENT01 - Windows 11 Pro]
-
-    C --> E[Active Directory]
-    C --> F[DNS]
-    C --> G[CompanyData Share]
-
-    D --> H[Domain Employee Login]
-    H --> E
-    H --> F
-    H --> G
-```
+![IT Help Desk Lab Architecture](Assets/Lab-Architecture.png)
 
 ## Lab Environment
 
