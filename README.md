@@ -182,12 +182,12 @@ A PowerShell script was created to:
 
 The following screenshots provide evidence of the lab configuration and verification.
 
-1.
-2.
-3.
-4.
-5.
-6.
+1.![Server Configuration](Screenshots/01-Server-Configuration.png)
+2. ![Active Directory](Screenshots/02-Active-Directory.png)
+3.![User Management](Screenshots/03-User-Management.png)
+4. ![File Permissions](Screenshots/04-File-Permissions.png)
+5.![Domain Joined Client](Screenshots/05-Domain-Joined.png)
+6.![Final Verification](Screenshots/06-Final-Verification.png)
 
 ## Skills Demonstrated
 
