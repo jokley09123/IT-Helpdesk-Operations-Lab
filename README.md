@@ -7,7 +7,7 @@
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Configured-2F6DB5)
 ![DNS](https://img.shields.io/badge/DNS-Configured-blue)
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell)
-           ![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
+ ![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
 
 A hands-on **IT Help Desk and System Administration Lab** built using **Windows Server 2022**, **Windows 11 Pro**, **VMware Workstation Pro**, **Active Directory Domain Services (AD DS)**, **DNS**, and **PowerShell**.
 
