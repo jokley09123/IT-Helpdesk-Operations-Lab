@@ -36,6 +36,18 @@ This project simulates a small company IT environment, demonstrating domain mana
 | DNS Server | 192.168.66.10 |
 | Default Gateway | Not configured |
 
+## Network Diagram
+
+![IT Help Desk Network Diagram](Architecture/Network-Diagram.png)
+
+The network diagram presents the infrastructure of the IT Help Desk Operations Lab, deployed in VMware Workstation Pro using an isolated Host-Only network (VMnet1).
+
+The environment consists of two virtual machines: DC01, running Windows Server 2022, and CLIENT01, running Windows 11 Pro. DC01 serves as the Domain Controller, providing Active Directory Domain Services (AD DS) and DNS for the `helpdesk.test` domain.
+
+CLIENT01 is connected to the domain and communicates with DC01 to authenticate users and access the `CompanyData` shared folder. Department-level access is managed through Active Directory security groups and NTFS permissions.
+
+Both virtual machines operate within the `192.168.66.0/24` subnet, with DC01 configured as the DNS server.
+
 ## Active Directory Structure
 
 **Domain:** `helpdesk.test`
